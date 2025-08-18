@@ -1,3 +1,3 @@
 <template>
-  <div>我是home页面</div>
+ 我是home页面
 </template>
