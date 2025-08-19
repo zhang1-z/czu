@@ -19,3 +19,9 @@ export const getHotAPI = () => {
     url: '/home/hot'
   })
 }
+
+export const getGoodAPI = () => {
+  return httpInstance({
+    url: '/home/goods'
+  })
+}
