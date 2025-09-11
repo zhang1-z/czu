@@ -37,14 +37,14 @@ const confirm = () => {
 
 //创建订单
 const createOrder = async () => {
- const res = await createOrderAPI({
+  const res = await createOrderAPI({
     deliveryTimeType: 1,
     payType: 1,
     payChannel: 1,
     buyerMessage: '',
     goods: checkInfo.value.goods.map(item => {
       return {
-        skuid: item.skuid,
+        skuId: item.skuId,
         count: item.count
       }
     }),
@@ -57,9 +57,11 @@ const createOrder = async () => {
       id: orderId
     }
   })
-  //更新购物车
+    //更新购物车
   cartStore.updateNewList()
 }
+
+
 
 
 </script>
@@ -157,7 +159,7 @@ const createOrder = async () => {
         <!-- 提交订单 -->
         <div class="submit">
           <!-- 跳转失败 -->
-          <el-button type="primary" size="large" @click="router.push('/pay')">提交订单</el-button>
+          <el-button type="primary" size="large" @click="createOrder">提交订单</el-button>
         </div>
       </div>
     </div>
